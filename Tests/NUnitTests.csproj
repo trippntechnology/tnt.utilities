@@ -1,32 +1,29 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+  <!-- Placeholder assembly metadata is verified by UtilitiesTests; these override Directory.Build.props -->
   <PropertyGroup>
     <AssemblyVersion>2.2.2.2</AssemblyVersion>
     <Authors>Authors</Authors>
     <Company>Company</Company>
-    <Configurations>Debug;Release;Debug_Nuget_Local</Configurations>
     <Copyright>Copyright</Copyright>
     <Description>Description</Description>
     <FileVersion>3.3.3.3</FileVersion>
-    <ImplicitUsings>enable</ImplicitUsings>
     <IsPackable>false</IsPackable>
-    <Nullable>enable</Nullable>
     <PackageId>Package ID</PackageId>
     <PackageProjectUrl>URL</PackageProjectUrl>
     <Product>Product</Product>
-    <TargetFramework>net9.0-windows</TargetFramework>
     <Version>1.1.1.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
-    <PackageReference Include="NUnit" Version="4.3.2" />
-    <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
-    <PackageReference Include="NUnit.Analyzers" Version="4.6.0">
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="NUnit" Version="5.0.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" />
+    <PackageReference Include="NUnit.Analyzers" Version="4.15.0">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="coverlet.collector" Version="6.0.4">
+    <PackageReference Include="coverlet.collector" Version="10.1.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
