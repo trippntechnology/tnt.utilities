@@ -12,7 +12,7 @@
 		<SymbolPackageFormat>symbols.nupkg</SymbolPackageFormat>
 		<Title>TNT Utilities</Title>
 		<UseWindowsForms>true</UseWindowsForms>
-		<Version>3.0.0</Version>
+		<Version>4.0.0</Version>
 	</PropertyGroup>
 
 	<ItemGroup>
